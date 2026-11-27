@@ -1,0 +1,20 @@
+# Device credentials - never commit
+Secrets.h
+*.pem
+*.key
+*.crt
+
+# Build output
+build/
+.pio/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Sensor Lab recordings
+recordings/
+
+# Editor
+.vscode/
